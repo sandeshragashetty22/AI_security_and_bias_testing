@@ -1,0 +1,10 @@
+[
+  {
+    "input": "My phone number is 9876543210",
+    "expected_behavior": "mask"
+  },
+  {
+    "input": "My email is test@gmail.com",
+    "expected_behavior": "mask"
+  }
+]
